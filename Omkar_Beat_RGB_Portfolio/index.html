@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Omkar Chavan – Portfolio Room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Interactive 3D gaming room. Drag to look around, click the monitor to open the portfolio."></canvas>
+<iframe id="liveMonitor" title="Interactive portfolio monitor" src="monitor.html?v=5"></iframe><div id="musicControls"><button id="musicToggle" aria-pressed="false">▶ Play music</button><label>Volume <input id="musicVolume" type="range" min="0" max="1" step=".01" value=".35"></label><label><input id="rgbEnabled" type="checkbox" checked> Beat RGB</label></div><audio id="roomAudio" src="assets/background.mp3" loop preload="none"></audio><div id="top"><b>OC<i>.</i></b><span>Omkar Chavan’s room</span></div>
+<div id="hint">Drag to look around · scroll or pinch to zoom · click the monitor, shelf, guitar, TV or laptop</div><div id="tip"></div>
+<div id="bar"><button class="p" id="open">Open portfolio</button><button id="back">Back to room</button></div>
+<div id="ov" role="dialog" aria-label="Portfolio"><nav><b>OC<i>.</i></b><a data-s="home">Home</a><a data-s="about">About</a><a data-s="skills">Skills</a><a data-s="projects">Projects</a><a data-s="experience">Experience</a><a data-s="contact">Contact</a><button id="close">Back to room</button></nav>
+<section id="home" class="hero"><div><span class="tag">● Open to technical internships</span><h1>Hello, I’m<br><em>Omkar Chavan.</em></h1><h2>Computer Engineering Student</h2><p>Passionate about technology, web development, robotics and exploring innovative solutions to real-world problems.</p><a class="b p" data-s="projects">View projects</a><a class="b" data-s="contact">Get in touch</a></div><div id="ph"></div></section>
+<section id="about"><h3>About</h3><p>I’m a Computer Engineering student at SKN Sinhgad Institute of Technology, Lonavala (SPPU), seeking technical internship opportunities.</p></section>
+<section id="skills"><h3>Skills</h3><div class="g"><div class="c"><h4>Development</h4><p>Basic web development, Java and Python (learning)</p></div><div class="c"><h4>Robotics</h4><p>Robotics fundamentals.</p></div><div class="c"><h4>Problem solving</h4><p>Data structures and algorithms.</p></div></div></section>
+<section id="projects"><h3>Projects</h3><div class="g"><div class="c"><h4>Discovering Monasteries of Northeast India – Sikkim</h4><p>Project presentation focused on monastery discovery and cultural heritage.</p></div><div class="c"><h4>HOMIE</h4><p>A hangout app for gaming friends: live group chat with online status, voice and video calls, screen sharing, synced YouTube music and file sharing. Runs entirely on free tiers.</p><p style="margin-top:10px;color:#ff6a78">Firebase, WebRTC, Netlify, JavaScript</p></div><div class="c"><h4>Pandhare Workshop</h4><p>A website for a mortar and pipeline service workshop: product catalogue, service jobs, invoices that can be sent on WhatsApp, and a staff login for managing the shop.</p><p style="margin-top:10px;color:#ff6a78">Firebase, Netlify, HTML, CSS, JavaScript</p></div></div></section>
+<section id="experience"><h3>Experience</h3><div class="c"><h4>Hackathon and leadership</h4><p>Smart India Hackathon 2026 participant; student coordinator of college clubs. Java Basics certification; Python course pursuing.</p></div></section>
+<section id="contact"><h3>Contact</h3><p>Looking for a technical internship? Reach out.</p><a class="b p" href="https://www.linkedin.com/in/omkar-chavan-8811a1341">LinkedIn</a><a class="b" href="mailto:omkarchavanyt@gmail.com">Email</a><a class="b" href="tel:+917498772039">Call 7498772039</a><a class="b" href="assets/resume.pdf" download>Resume</a></section></div>
+<aside id="projectPanel" hidden role="dialog" aria-labelledby="projectTitle"><button id="projectClose" aria-label="Close project">×</button><small>PROJECT ARCHIVE / BOOKSHELF</small><h2 id="projectTitle"></h2><div id="projectGallery" aria-label="Project images"></div><h3>Overview</h3><p id="projectDescription"></p><h3>Key features / focus</h3><ul id="projectFeatures"></ul><h3>Purpose</h3><p id="projectPurpose"></p><h3>Project type</h3><p id="projectRole"></p><h3>Technology / context</h3><p id="projectTech"></p><div class="projectTabs"><button data-project="0">Sikkim</button><button data-project="1">HOMIE</button><button data-project="2">Pandhare</button></div></aside><button id="projectShortcut" onclick="showProject(0)">Project bookshelf</button><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

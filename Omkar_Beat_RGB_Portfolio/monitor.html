@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=960">
+<style>
+*{box-sizing:border-box}html{width:1920px;height:1080px;overflow:hidden;background:#0b0b0d}html,body{margin:0}body{width:960px;height:540px;overflow:hidden;transform:scale(2);transform-origin:0 0;background:#0b0b0d;color:#f4f1f1;font-family:"Sora",system-ui,-apple-system,"Segoe UI",sans-serif}
+body{background:radial-gradient(ellipse at 80% 20%,rgba(255,42,61,.22),transparent 60%),#0b0b0d}
+nav{position:absolute;top:0;left:0;width:960px;z-index:2;height:56px;display:flex;align-items:center;gap:22px;padding:0 32px;border-bottom:1px solid #2a1c20}
+nav b{font-size:22px;margin-right:auto}nav b i{color:#ff2a3d;font-style:normal}
+nav a{color:#f4f1f1;font-size:13px;text-decoration:none;cursor:pointer;padding:6px 0;border-bottom:2px solid transparent}nav a:hover{color:#ff2a3d}nav a.on{color:#ff2a3d;border-color:#ff2a3d}
+nav .r{border:1px solid #ff2a3d;border-radius:8px;padding:7px 14px;color:#fff}
+main{position:relative;height:540px}body.h nav{display:none}
+.pg{position:absolute;inset:56px 0 0 0;padding:28px 40px;opacity:0;visibility:hidden;transform:translateY(10px);transition:.35s}.pg.on{opacity:1;visibility:visible;transform:none}
+#home{inset:0;padding:0;background:#0b0b0d url(assets/portfolio.png) 0 0/960px 540px no-repeat}.hs{position:absolute;display:block;border-radius:10px;transition:background .2s,box-shadow .2s;cursor:pointer}.hs:hover{background:rgba(255,42,61,.14);box-shadow:0 0 0 1px rgba(255,42,61,.6)}
+.tag{display:inline-block;border:1px solid #4a2a31;border-radius:99px;padding:5px 14px;font-size:12px}
+h1{font-size:46px;line-height:1.02;margin:14px 0 10px}h1 em{color:#ff2a3d;font-style:normal}
+h2{font-size:17px;margin:0 0 10px;border-left:4px solid #ff2a3d;padding-left:10px}
+p{color:#cfc6c8;line-height:1.55;font-size:14px;margin:0 0 12px}
+.b{display:inline-block;margin:4px 8px 0 0;padding:10px 18px;border-radius:9px;border:1px solid #ff2a3d;color:#fff;text-decoration:none;font-weight:600;font-size:13px;cursor:pointer;background:transparent;font-family:inherit}.b.p{background:#ff2a3d;box-shadow:0 0 18px rgba(255,42,61,.45)}
+.chips{display:flex;gap:10px;margin-top:18px}.chips span{border:1px solid #4a2a31;border-radius:10px;padding:8px 14px;font-size:12px;background:#140f12}
+#ph{height:400px;width:230px;background:url(assets/portfolio.png) no-repeat;background-size:321.5% auto;background-position:83.3% 100%;border-radius:18px;box-shadow:0 0 50px rgba(255,42,61,.28)}
+h3{font-size:28px;margin:0 0 20px}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.g.one{grid-template-columns:1fr}
+.c{border:1px solid #4a2a31;border-radius:14px;padding:18px;background:#140f12}.c h4{margin:0 0 8px;font-size:16px}.c p{font-size:13px;margin:0}.c .t{margin-top:10px;color:#ff6a78;font-size:12px}
+</style></head><body class="h">
+<nav><b>OC<i>.</i> <span style="font-size:14px;font-weight:600;margin-left:8px;padding-left:12px;border-left:1px solid #3a2a2e">Omkar Chavan</span></b><a data-s="home" class="on">Home</a><a data-s="about">About</a><a data-s="skills">Skills</a><a data-s="projects">Projects</a><a data-s="experience">Experience</a><a data-s="contact">Contact</a><a class="r" href="assets/resume.pdf" download>Resume</a></nav>
+<main>
+<section id="home" class="pg on"></section>
+<section id="about" class="pg"><h3>About</h3><div class="g"><div class="c"><h4>College</h4><p>SKN Sinhgad Institute of Technology, Lonavala (SPPU)</p></div><div class="c"><h4>Field</h4><p>Computer Engineering student</p></div><div class="c"><h4>Goal</h4><p>Seeking technical internship opportunities.</p></div></div></section>
+<section id="skills" class="pg"><h3>Skills</h3><div class="g"><div class="c"><h4>Development</h4><p>Basic web development, Java and Python (learning)</p></div><div class="c"><h4>Robotics</h4><p>Robotics fundamentals.</p></div><div class="c"><h4>Problem solving</h4><p>Data structures and algorithms.</p></div></div></section>
+<section id="projects" class="pg"><h3>Projects</h3><div class="g"><div class="c"><h4>Sikkim Monasteries</h4><p>Project presentation on the monasteries of Northeast India, focused on Sikkim and its cultural heritage.</p></div><div class="c"><h4>HOMIE</h4><p>Hangout app for gaming friends: group chat, voice and video calls, screen sharing, synced music and file sharing.</p><p class="t">Firebase · WebRTC · Netlify</p></div><div class="c"><h4>Pandhare Workshop</h4><p>Website for a mortar and pipeline service workshop: catalogue, service jobs and WhatsApp invoices.</p><p class="t">Firebase · Netlify · JavaScript</p></div></div></section>
+<section id="experience" class="pg"><h3>Experience</h3><div class="g one"><div class="c"><h4>Hackathon and leadership</h4><p>Smart India Hackathon 2026 participant; student coordinator of college clubs. Java Basics certification; Python course pursuing.</p></div></div></section>
+<section id="contact" class="pg"><h3>Contact</h3><p>Looking for a technical internship? Reach out.</p><a class="b p" target="_blank" rel="noopener" href="https://www.linkedin.com/in/omkar-chavan-8811a1341">LinkedIn</a><a class="b" href="mailto:omkarchavanyt@gmail.com" target="_top">Email</a><a class="b" href="assets/resume.pdf" download>Resume</a></section>
+</main>
+<script>function show(id){document.body.className=id==='home'?'h':'';document.querySelectorAll('.pg').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('nav a[data-s]').forEach(a=>a.classList.toggle('on',a.dataset.s===id))}
+document.querySelectorAll('nav [data-s]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.s)});
+const H=[['about',700,18,75,40],['skills',815,18,65,40],['projects',920,18,95,40],['experience',1058,18,127,40],['contact',1228,18,92,40],['assets/resume.pdf',1361,17,167,44],['projects',182,527,254,58],['assets/resume.pdf',460,527,292,57],['skills',175,640,224,138],['skills',424,640,224,138],['skills',672,640,224,138],['https://www.linkedin.com/in/omkar-chavan-8811a1341',1568,317,50,50],['mailto:omkarchavanyt@gmail.com',1568,461,50,50]];
+for(const [t,x,y,w,hh] of H){const a=document.createElement('a');a.className='hs';a.style.cssText=`left:${x/16.72}%;top:${y/9.41}%;width:${w/16.72}%;height:${hh/9.41}%`;if(/^(https|mailto|assets)/.test(t)){a.href=t;if(t.startsWith('assets'))a.download='';else if(t.startsWith('http'))a.target='_blank';else a.target='_top'}else a.onclick=()=>show(t);document.getElementById('home').appendChild(a)}</script>
+</body></html>
